@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Splash</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#111111;
+    color:white;
+}
+
+/* Encabezado */
+header{
+    background:linear-gradient(90deg,#1a1a1a,#2b2b2b);
+    padding:25px;
+    text-align:center;
+    border-bottom:2px solid #d4af37;
+    box-shadow:0 5px 15px rgba(0,0,0,.5);
+}
+
+header h1{
+    color:#d4af37;
+    font-size:34px;
+}
+
+header p{
+    margin-top:8px;
+    color:#d8d8d8;
+}
+
+/* Contenedor */
+.contenedor{
+    width:95%;
+    max-width:1200px;
+    margin:30px auto;
+}
+
+/* Botón */
+.boton{
+    display:inline-block;
+    margin-bottom:20px;
+    padding:12px 25px;
+    background:#d4af37;
+    color:#111;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.boton:hover{
+    background:#f1c75b;
+}
+
+/* Marco del catálogo */
+iframe{
+    width:100%;
+    height:85vh;
+    border:none;
+    border-radius:15px;
+    background:white;
+    box-shadow:0 10px 25px rgba(0,0,0,.5);
+}
+
+/* Pie */
+footer{
+    margin-top:30px;
+    padding:20px;
+    text-align:center;
+    background:#0a0a0a;
+    color:#bfbfbf;
+    border-top:2px solid #d4af37;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Splash</h1>
+    <p>Explora todas nuestras fragancias disponibles.</p>
+</header>
+
+<div class="contenedor">
+
+    <a href="index.html" class="boton">
+        Volver al catálogo
+    </a>
+
+    <iframe
+        src="https://docs.google.com/document/d/1mGoShySXamjxlgROKdTtauVIKK5ahebPwEA4ND8Dw8I/preview">
+    </iframe>
+
+</div>
+
+<footer>
+    © 2026 Catálogo de Fragancias
+</footer>
+
+</body>
+</html>
